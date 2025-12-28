@@ -7,7 +7,7 @@ os.makedirs("outputs/predictions", exist_ok=True)
 os.makedirs("outputs/temp", exist_ok=True)
 os.makedirs("outputs/logs", exist_ok=True)
 
-model = YOLO("model/best.pt")
+model = YOLO("yolov8n.pt")
 
 def detect_logos(image_path):
     try:
